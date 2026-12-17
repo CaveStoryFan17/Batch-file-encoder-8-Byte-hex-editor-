@@ -1,7 +1,7 @@
 # Batch File Obfuscator (8 Byte File Hex Editor)
 
 A lightweight Python utility that overwrites the first 8 bytes of any target file with custom hexadecimal values.
-By default, this script is configured to inject a UTF-16 LE Byte Order Mark (FF FE) followed by &cls and a Windows newline (26 63 6C 73 0D 0A), which is commonly used to obfuscate or format Windows batch scripts.
+By default, this script is configured to inject a UTF-16 LE Byte Order Mark (FF FE) followed by &cls and a Windows newline (26 63 6C 73 0D 0A), which is used to obfuscate or format Windows batch scripts.
 
 # Prerequisites
 
