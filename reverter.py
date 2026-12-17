@@ -12,3 +12,4 @@ with open(file_path, "wb") as f:
     f.write(recovered)
 
 print("Converted back to ASCII!")
+input()
