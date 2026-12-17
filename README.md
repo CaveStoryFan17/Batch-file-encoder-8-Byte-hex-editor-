@@ -33,3 +33,5 @@ Use code with caution.
 # Warning
 
 This tool modifies files in-place without creating a backup. Because it overwrites existing data at the very beginning of the file rather than inserting new bytes, make sure to keep a backup copy of important files before running the script.
+
+- I included "remover.py" which works the same as the main script, it just converts your file back into regular ASCII text.
